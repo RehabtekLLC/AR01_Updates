@@ -1,0 +1,16 @@
+{
+  "latest": "2.10.0-research.1",
+  "minSupported": null,
+  "versions": [
+    {
+      "version": "2.10.0-research.1",
+      "released": "2026-12-12T00:33:09Z",
+      "installerUrl": "https://github.com/RehabtekLLC/AR01_Updates/releases/download/research-gui-v2.10.0-research.1/AR01-Research-Setup-2.10.0-research.1.exe",
+      "sha256": "7b2d61008209cf4fda5cbe70a274d3d78c616df18e67f55af5b04df07c725940",
+      "sizeBytes": 25309559,
+      "prerelease": false,
+      "channel": "research",
+      "notesUrl": "https://github.com/RehabtekLLC/AR01_Updates/releases/tag/research-gui-v2.10.0-research.1"
+    }
+  ]
+}
